@@ -37,7 +37,7 @@ The goal of this project is to demonstrate a structured testing process and a te
 | # | Step | Artifact | Purpose |
 |---|---|---|---|
 <<<<<<< HEAD
-| 1 | Application exploration | [01-application exploration.xlsx](docs/01-application-exploration.xlsx) | Mapped pages, flows, buttons and starting states |
+| 1 | Application exploration | [01-application exploration.xlsx](docs/01-Application-exploration.xlsx) | Mapped pages, flows, buttons and starting states |
 | 2 | Requirements analysis | [02-requirements analysis.xlsx](docs/02-requirements-analysis.xlsx) | Proposed requirements with evidence and status |
 | 3 | Test planning | [03-test planning.docx](docs/03-test-planning.docx) | Objective, scope, priorities, approach, environment |
 | 4 | Test design | [04-test design.xlsx](docs/04-test-design.xlsx) | 39 test cases with preconditions, steps, expected results |
