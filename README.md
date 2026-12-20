@@ -37,12 +37,12 @@ The goal of this project is to demonstrate a structured testing process and a te
 | # | Step | Artifact | Purpose |
 |---|---|---|---|
 | 1 | Application exploration | [1-application-exploration.xlsx](docs/1-Application-exploration.xlsx) | Mapped pages, flows, buttons and starting states |
-| 2 | Requirements analysis | [2-requirements-analysis.xlsx](docs/2-requirements-analysis.xlsx) | Proposed requirements with evidence and status |
-| 3 | Test planning | [3-test-planning.docx](docs/3-test-planning.docx) | Objective, scope, priorities, approach, environment |
-| 4 | Test design | [4-test-design.xlsx](docs/4-test-design.xlsx) | 39 test cases with preconditions, steps, expected results |
-| 5 | Test execution | [5-test-execution.xlsx](docs/5-test-execution.xlsx) | Actual results, statuses, evidence + regression sheet |
-| 6 | Defect reporting | [6-defect-report.xlsx](docs/6-defect-report.xlsx) | 2 reproducible defect reports with severity and priority |
-| 7 | Final summary | [7-test-summary-report.docx](docs/7-test-summary-report.docx) | Results, limitations and release recommendation |
+| 2 | Requirements analysis | [2-requirements-analysis.xlsx](docs/2-Requirements-analysis.xlsx) | Proposed requirements with evidence and status |
+| 3 | Test planning | [3-test-planning.docx](docs/3-Rest-planning.docx) | Objective, scope, priorities, approach, environment |
+| 4 | Test design | [4-test-design.xlsx](docs/4-Test-design.xlsx) | 39 test cases with preconditions, steps, expected results |
+| 5 | Test execution | [5-test-execution.xlsx](docs/5-Test-execution.xlsx) | Actual results, statuses, evidence + regression sheet |
+| 6 | Defect reporting | [6-defect-report.xlsx](docs/6-Defect-report.xlsx) | 2 reproducible defect reports with severity and priority |
+| 7 | Final summary | [7-test-summary-report.docx](docs/7-Test-summary-report.docx) | Results, limitations and release recommendation |
 
 ## Results at a glance
 
