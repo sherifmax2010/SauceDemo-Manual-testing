@@ -124,6 +124,6 @@ The core user journey (login → browse → cart → checkout → confirmation) 
 
 ## Author
 
-**<Your Name>**
-GitHub: `<your-username>` · Email: `<your-email>`
+**Sherif Tharwat**
+GitHub: `sherifmax2010`  · Email: `sherifmax2010@gmail.com`
 Testing performed: December 2026
