@@ -71,7 +71,7 @@ The goal of this project is to demonstrate a structured testing process and a te
 
 ![BUG-02 evidence](evidence/TC38.png)
 
-Full steps to reproduce, severity reasoning and screenshots: [06-defect-report.xlsx](docs/06-defect-report.xlsx).
+Full steps to reproduce, severity reasoning and screenshots: [06-defect-report.xlsx](docs/06-Defect-report.xlsx).
 
 ## Regression
 
